@@ -1,13 +1,17 @@
-### Hi there, I'm Mert Koçak 👋
-- 🔭 I’m currently working on Python and SQL
-- 🌱 I’m currently learning data science , machine learning and artificial intelligence
-- 📫 How to reach me: merrtkocak@outlook.com
+<img src="./assets/banner.svg" alt="Mert Koçak, Data Scientist" width="100%" />
 
+[Website](https://mertkocak.dev/) · [LinkedIn](https://www.linkedin.com/in/mert-kocak/) · [Kaggle](https://www.kaggle.com/benmertkocak) · [Medium](https://medium.com/@benmertkocak) · [Email](mailto:merrtkocak@outlook.com)
 
-<img align="left" width="48%"  src="https://github-readme-stats.vercel.app/api?username=benmertkocak&show_icons=true&locale=en" />
-<img align="left" width="37%" src="https://github-readme-stats.vercel.app/api/top-langs?username=benmertkocak&show_icons=true&locale=en&layout=compact" />
+## About me
 
-<img align="left" src="https://komarev.com/ghpvc/?username=benmertkocak&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+I am a Data Scientist with nearly 3 years of experience at Eroğlu Holding (COLIN'S), building production-grade AI and data solutions for retail and e-commerce. I specialize in LLM-powered automation, multimodal Generative AI and end-to-end data pipelines on Microsoft Azure and Google BigQuery. With a Master's degree in Data Science, I focus on turning business problems into measurable impact. As a disciplined, team-oriented and fast-learning professional, I aim to keep creating added value with scalable AI solutions.
 
+## Tech stack
 
+**Languages:** `Python` `SQL` `R` `C++`
 
+**AI & ML:** `LLMs` `Computer vision` `TensorFlow` `scikit-learn` `CatBoost` `OpenCV` `FashionCLIP`
+
+**Data:** `BigQuery` `SQL Server` `Microsoft Fabric` `Pandas` `NumPy`
+
+**Cloud & MLOps:** `Azure Container Apps` `Azure Pipelines` `Docker` `Google Cloud`
